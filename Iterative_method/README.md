@@ -1,7 +1,5 @@
 # Iterative-method results
 
-The files here are selected historical results from `assignment_3/results`. The original files have been copied without rerunning the solvers. ADI/TDMA, GPU, Anderson acceleration, and exploratory test directories are not included wholesale; the Re=10000 Minmod N=41 field is an exception selected because it was used by the existing comparison export.
-
 ## Organization
 
 - `code/`: the three original SIMPLE solver source files.
