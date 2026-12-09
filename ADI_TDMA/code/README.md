@@ -52,7 +52,7 @@ Default parameters in `simple_cavity_adi.hpp` can be overridden with `-Dname=val
 
 | Parameter | Default | Purpose |
 |---|---:|---|
-| `SOLVER_ALPHA_U` | 0.3 | Velocity under-relaxation |
+| `SOLVER_ALPHA_U` | 0.5 | Velocity under-relaxation |
 | `SOLVER_ALPHA_P` | 0.1 | Pressure under-relaxation |
 | `SOLVER_MOMENTUM_SWEEPS` | 3 | Momentum ADI cycles per SIMPLE iteration |
 | `SOLVER_PRESSURE_SWEEPS` | 200 | Maximum pressure-correction ADI cycles per SIMPLE iteration |
