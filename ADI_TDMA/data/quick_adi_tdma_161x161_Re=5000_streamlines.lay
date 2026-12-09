@@ -1,0 +1,138 @@
+#!MC 1410
+$!VarSet |LFDSFN1| = '"quick_adi_tdma_161x161_Re=5000.plt"'
+$!ReadDataSet '|LFDSFN1|'
+  ReadDataOption = New
+  ResetStyle = Yes
+$!RemoveVar |LFDSFN1|
+$!FrameLayout
+  Width = 7
+  Height = 7.45
+  ShowBorder = No
+$!PlotType = Cartesian2D
+$!ActiveFieldMaps = [1]
+$!FieldLayers ShowMesh = No
+$!FieldLayers ShowEdge = No
+$!FieldLayers ShowContour = No
+$!FieldLayers ShowVector = No
+$!FieldLayers ShowStreamtraces = Yes
+$!GlobalTwoDVector UVar = 4
+$!GlobalTwoDVector VVar = 5
+$!TwoDAxis AxisMode = XYDependent
+$!TwoDAxis XDetail {VarNum = 1 RangeMin = 0 RangeMax = 1 GRSpacing = 0.2}
+$!TwoDAxis YDetail {VarNum = 2 RangeMin = 0 RangeMax = 1 GRSpacing = 0.2}
+$!TwoDAxis XDetail {Title {TitleMode = UseText Text = 'x/L'}}
+$!TwoDAxis YDetail {Title {TitleMode = UseText Text = 'y/L'}}
+$!TwoDAxis XDetail {AxisLine {Edge = 1}}
+$!TwoDAxis YDetail {AxisLine {Edge = 1}}
+$!StreamAttributes Color = Black
+$!StreamAttributes LineThickness = 0.18
+$!StreamAttributes ArrowheadSize = 0.6
+$!StreamAttributes ArrowheadSpacing = 22
+$!StreamAttributes MaxSteps = 1250
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.023}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.038}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.057}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.081}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.111}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.146}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.185}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.229}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.276}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.328}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.384}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.441}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.493}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.5 Y = 0.521}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.792 Y = 0.042}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.792 Y = 0.029}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.792 Y = 0.017}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.792 Y = 0.056}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.046 Y = 0.134}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.031 Y = 0.134}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.017 Y = 0.134}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.045 Y = 0.910}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.030 Y = 0.910}
+$!Streamtrace Add
+  StreamType = TwoDLine
+  StreamDirection = Both
+  StartPos {X = 0.016 Y = 0.910}
+$!AttachText
+  AnchorPos {X = 53 Y = 97}
+  Anchor = HeadCenter
+  TextShape {Height = 18}
+  Text = 'Lid-driven cavity streamlines'
+$!AttachText
+  AnchorPos {X = 53 Y = 92.2}
+  Anchor = HeadCenter
+  TextShape {Height = 12}
+  Text = 'QUICK ADI-TDMA  |  Re = 5000  |  161 x 161 uniform grid'
+$!SetStyleBase Config
